@@ -1,0 +1,19 @@
+{
+  "name": "moli-cinema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moli — кино шиг танилцуулах вэбсайт (Next.js)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve@latest out"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

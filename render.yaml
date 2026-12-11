@@ -1,0 +1,10 @@
+# Render Blueprint: Moli — кино шиг танилцуулга (Next.js static export)
+services:
+  - type: web
+    runtime: static
+    name: moli-cinema
+    buildCommand: npm install && npm run build
+    staticPublishPath: out
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
