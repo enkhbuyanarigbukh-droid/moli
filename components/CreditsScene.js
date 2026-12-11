@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 import face0 from "@/assets/moli/face0.webp";
 import { useScrollProgress } from "@/hooks/useScrollProgress";
 import { useMotionOK } from "@/hooks/useReducedMotion";
-import { TEAM } from "@/lib/content";
+import { ADVISOR, TEAM } from "@/lib/content";
 
 /** Scene 08 — end credits that roll up as you scroll. */
 export default function CreditsScene() {
@@ -74,6 +74,11 @@ export default function CreditsScene() {
               </li>
             ))}
           </ul>
+
+          <div className="credits__block">
+            <span className="credits__role">{ADVISOR.role}</span>
+            <b className="credits__thanks">{ADVISOR.name}</b>
+          </div>
 
           <div className="credits__block">
             <span className="credits__role">Гол дүрд</span>
